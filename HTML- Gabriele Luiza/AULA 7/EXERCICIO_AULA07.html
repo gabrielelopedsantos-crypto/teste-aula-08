@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXERCICIO AULA 7</title>
+</head>
+<body>
+    <h2>CADASTRO ALUNO</h2>
+    
+    <form action="#">
+       
+       <fieldset>
+        <legend>informações</legend>
+        <label for="nome_usuario">Nome:</label>
+        <input type="text" name="name" id="nome_usuario">
+        <br><br>
+        <label for="Email_usuario">Email:</label>
+        <input type="email" name="email" id="Email_usuario">
+        <br><br>
+       <label for="Idade_usuario">Idade:</label>
+       <input type="number" name="idade" id="Idade_usuario" required>  
+
+       <label for="Cep_usuario">CEP:</label>
+       <input type="number" name="Cep" id="Cep_usuario">
+      
+       <br>
+       <br>
+       <label for="Senha_usuario">Senha:</label>
+       <input type="password" name="senha" id="Senha_usuario">
+       </fieldset>
+       <br><br>
+       <fieldset>
+       <legend>localização</legend>
+       <P>localidade</P>
+
+       <input type="radio" name="localidade" id="cidade_usuario1">
+       <label for="">viamão</label>
+       <br>
+       <input type="radio" name="localidade" id="cidade_usuario2">
+       <label for="">canoas</label>
+       <br>
+       <input type="radio" name="localidade" id="cidade_usuario3">
+       <label for="">alvorada</label>
+       <br>
+       <input type="radio" name="localidade" id="cidade_usuario4">
+       <label for="">gravatai</label>
+       <br><br>
+       </fieldset>
+      
+      <fieldset>
+        <legend>infos localização</legend>
+       <p>Unidades do IOS</p>
+
+       <input type="checkbox" name="P_areia" id="P_areia">
+       <label for="">Passo da Areia</label>
+       <br>
+       <input type="checkbox" name="Assis_Brasil" id="Assis_Brasil">
+       <label for="">Assis Brasil</label>
+       <br>
+       <input type="checkbox" name="Centro" id="Centro">
+       <label for="">Centro</label>
+       <br><br>
+       </fieldset>
+      
+      
+       <p>Cursos:</p>
+
+       <select name="Listas_cursos" id="Curso">
+          <option value="opçao" disabled selected>selecione uma opçao</option>
+          <option value="dev_web">Dev. Web </option>
+          <option value="Suporte">Suporte ti</option>
+          <option value="erp">Adm. ERP</option>
+          <option value="pbi">Power B.I</option>
+       </select>
+       <br><br>
+    
+
+       <label for="Sugestões/feedback">Sugestões, elogios e criticas</label><br><br>
+       <textarea 
+       name="feedback" 
+       id="feedback" 
+       placeholder="Deixe aqui sua mensagem"
+       cols="40" 
+       rows="15"
+       required></textarea> <br><br>
+       
+      <input type="submit" value="Login">
+    </form>
+
+</body>
+</html>
